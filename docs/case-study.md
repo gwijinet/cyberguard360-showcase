@@ -35,3 +35,7 @@ CyberGuard 360 remains under development. It is not a production-certified secur
 The public website offers a fictional, read-only asset review register. No administrative operations, credentials, network addresses or operational systems are exposed. The original repository remains private. No customer data, internal configuration, source code or proprietary algorithms are included here.
 
 [Request a supervised walkthrough](mailto:cyrilarthur0@gmail.com).
+
+## Recent development
+
+November 2026 development branches contain authenticated asset and maintenance workflows, a scored risk register with acceptance and audit records, security-control evidence and risk/requirement mappings, and production configuration and recovery-readiness work. These are branch-level milestones, not verified production releases or compliance certifications. The public example is isolated from operational systems.
