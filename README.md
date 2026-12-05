@@ -18,6 +18,15 @@ An independent development-stage platform foundation for auditable enterprise IC
 
 **Technology:** Next.js · TypeScript · NestJS · PostgreSQL · Prisma · Docker
 
+## Recent engineering milestones — November 2026
+
+- Authenticated asset inventory and maintenance workflows with operational audit timelines.
+- Risk-register development: risk scoring, review and acceptance, role-sensitive workflows and audit trails.
+- Security-controls development: control evidence, requirement and risk mappings, role authorization and audit tests.
+- Production-security foundation development: configuration validation, database readiness and recovery-drill support.
+
+The risk, controls and production-security features are documented development-branch milestones (27–28 November), not a claim that they are merged or publicly deployed. No independent security certification, regulatory compliance or live monitoring is claimed. The public demonstration uses fictional assets and risk records only.
+
 ## Explore the project
 
 - [Public interactive evaluation sample](https://zavireq-employer-showcase.vercel.app/#cyber)
